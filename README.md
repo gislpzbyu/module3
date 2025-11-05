@@ -5,7 +5,7 @@ It allows users to create, edit, delete, list, and search notes directly from th
 
 As a software engineer, my goal with this project was to deepen my understanding of **TypeScript’s static typing**, **asynchronous programming**, and **modular architecture**. I wanted to move beyond syntax practice and create a small but complete command-line application that demonstrates how these concepts work together in real-world development.
 
-[Software Demo Video](https://youtube.com/your-demo-link)
+[Software Demo Video](https://youtu.be/yEIy1pWHFYo)
 
 ---
 
